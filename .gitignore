@@ -1,0 +1,26 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 忽略模型权重和中间结果
+models/checkpoints
+models/Llama-3.2-3B
+
+# 忽略 IDE 配置
+.idea/
+.vscode/
+
+# 忽略日志和输出
+*.log
+*.out
+*.tmp
+
+# 忽略临时文件
+*.swp
+*.bak
+*.~ 
+data/raw/Give Me Some Credit/GMSC-3role-gemini-long.csv
+
+*.csv
